@@ -1,0 +1,6 @@
+{
+  "name": "Unicórnio nas Nuvens",
+  "description": "Jogo vertical 2D infantil onde um unicórnio kawaii salta automaticamente por nuvens mágicas, coleta estrelas e moedas, desbloqueia personalizações e explora cinco reinos encantados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

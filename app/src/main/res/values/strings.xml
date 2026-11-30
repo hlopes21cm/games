@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Unicórnio nas Nuvens</string>
+    <string name="game_title">UNICÓRNIO NAS NUVENS</string>
+    <string name="game_subtitle">Salte pelas nuvens mágicas!</string>
+    <string name="btn_play">JOGAR</string>
+    <string name="btn_customize">PERSONALIZAR</string>
+    <string name="btn_sound_on">SOM LIGADO</string>
+    <string name="btn_sound_off">SOM DESLIGADO</string>
+    <string name="label_best_score">MELHOR PONTUAÇÃO</string>
+    <string name="label_coins">MOEDAS</string>
+    <string name="label_stars">ESTRELAS</string>
+    <string name="label_score">PONTOS</string>
+    <string name="label_height">ALTURA</string>
+    <string name="pause_title">JOGO PAUSADO</string>
+    <string name="btn_resume">CONTINUAR</string>
+    <string name="btn_restart">REINICIAR</string>
+    <string name="btn_main_menu">VOLTAR AO MENU</string>
+    <string name="game_over_prompt">QUE TAL TENTAR NOVAMENTE?</string>
+    <string name="game_over_new_record">NOVO RECORDE!</string>
+    <string name="btn_play_again">JOGAR NOVAMENTE</string>
+    <string name="btn_menu_principal">MENU PRINCIPAL</string>
+    <string name="customize_title">ATELIÊ DO UNICÓRNIO</string>
+    <string name="btn_back">Voltar</string>
+    <string name="btn_pause">Pausar jogo</string>
+    <string name="drag_hint">Arraste o dedo para mover</string>
+</resources>
